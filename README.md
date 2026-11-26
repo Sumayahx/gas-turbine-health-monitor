@@ -1,6 +1,6 @@
 # Gas Turbine Predictive Maintenance & Remaining Useful Life (RUL) Monitor
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](--)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gas-turbine-health-monitor-dashboard.streamlit.app/)
 
 An end-to-end **Condition-Based Monitoring (CBM)** and **Predictive Maintenance** pipeline built on the **NASA C-MAPSS (FD001)** turbofan engine degradation dataset, paired with an interactive **Streamlit Fleet Health Dashboard**.
 
@@ -10,7 +10,7 @@ An end-to-end **Condition-Based Monitoring (CBM)** and **Predictive Maintenance*
 
 ## Live Interactive Dashboard
 
-Explore the **Turbine Fleet Health & RUL Monitor** live here: **[Launch Dashboard](--)**
+Explore the **Turbine Fleet Health & RUL Monitor** live here: **[Launch Dashboard](https://gas-turbine-health-monitor-dashboard.streamlit.app/)**
 
 ### Dashboard Capabilities
 * **Simulated Live Telemetry Replay:** Select any of the 100 unseen test turbines (`Unit #001` – `Unit #100`) and scrub through operating cycles to observe real-time RUL predictions.
